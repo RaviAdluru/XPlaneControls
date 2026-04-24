@@ -1,0 +1,39 @@
+# Default configuration for XPlaneControls
+
+connection:
+  xplane_host: "127.0.0.1"
+  xplane_port: 49000
+  local_port: 49001
+  timeout_sec: 3.0
+
+control_loop:
+  frequency_hz: 10
+  max_bank_angle_deg: 25
+  max_pitch_angle_deg: 15
+
+# PID gains — starting points for Cessna 172SP at ~100 knots
+pid_gains:
+  roll:
+    kp: 0.02
+    ki: 0.001
+    kd: 0.01
+  pitch:
+    kp: 0.03
+    ki: 0.002
+    kd: 0.015
+  heading:
+    kp: 1.5
+    ki: 0.05
+    kd: 0.3
+  altitude:
+    kp: 0.01
+    ki: 0.001
+    kd: 0.005
+
+trajectory:
+  lookahead_t: 0.02
+  num_search_points: 200
+
+logging:
+  directory: "flight_logs"
+  level: "INFO"
